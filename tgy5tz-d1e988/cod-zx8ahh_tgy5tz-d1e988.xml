@@ -1,7 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
-<?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
       <titleStmt>
@@ -60,15 +57,15 @@
     </front>
     <body>
       <div xml:id="tgy5tz-d1e988">
-        <head>Caput 1</head>
-        <head type="question-title">De unitate et distinctione in communi</head>
-        <p>
+        <head xml:id="tgy5tz-d1e988-Hd1e108">Caput 1</head>
+        <head xml:id="tgy5tz-d1e988-Hd1e110" type="question-title">De unitate et distinctione in communi</head>
+        <p xml:id="tgy5tz-d1e988-d1e113">
           <lb ed="#M" n="2"/>TRACTATVS III
           <lb ed="#M" n="3"/>De Distinctionibus,
           <lb ed="#M" n="4"/>CAPVT I.
           <lb ed="#M" n="5"/>De Vnitate et Distinctione In Communi.
         </p>
-        <p>
+        <p xml:id="tgy5tz-d1e988-d1e124">
           <lb ed="#M" n="6"/>Quoniam unitas est fundamentum pluralitatis, et distinctionis, de illa
           <lb ed="#M" n="7"/>prius agendo <hi rend="underline">Dico</hi> Quod unitas definiri Sic possit:
           <lb ed="#M" n="8"/>Est essentia positiva Rei explicata per negationem divisionis, Haec ne<lb ed="#M" break="no" n="9"/>gatio divisionis, non est negatio divisionis rei ab alia, Sed rei a se ipsa,
@@ -83,7 +80,7 @@
           <lb ed="#M" n="13"/>nam ante mundum conditum Deus erat unus, nec a quopiam erat
           <lb ed="#M" n="14"/>actu divisus, quia nihil erat praeter Deum, ergo divisum esse ab alio, non per<lb ed="#M" break="no" n="15"/>tinet ad unitatis definitionem, Sed est proprietas, quae posita rerum multi<lb ed="#M" break="no" n="16"/>tudine unitatem sequitur.
         </p>
-        <p>
+        <p xml:id="tgy5tz-d1e988-d1e165">
           <lb ed="#M" n="17"/><seg>Unitati opponitur multitudo quatenus multitudo est, non quatenus rationem
           <lb ed="#M" n="18"/>unius induit aliquo modo.
           <note type="marginal-note" place="margin-right">
@@ -106,7 +103,7 @@
           <lb ed="#M" n="7"/>opponitur, quatenus constat divisione quadam Entium, ac divisione eorum a se
           <lb ed="#M" n="8"/>invicem.
         </p>
-        <p>
+        <p xml:id="tgy5tz-d1e988-d1e219">
           <lb ed="#M" n="9"/>Ex iis, quae una sunt, quaedam dicuntur una per se, quaedam, per Accidens,
           <lb ed="#M" n="10"/><hi rend="underline">Una per se</hi> dicuntur, quae in sua essentia completa sunt. Completa autem illa
           <lb ed="#M" n="11"/>dicuntur, quae omnia habere ea censentur, quae intrinsece ad essentiam rei perfec<lb ed="#M" break="no" n="12"/>tè constituendam requiruntur, Et talia <hi rend="underline">primo</hi> sunt vel <hi rend="underline">Simplicia</hi>, ut
@@ -118,23 +115,23 @@
           <lb ed="#M" n="20"/>Vel accidentia cum accidentibus, Quae tamen discreta manent ac divisa
           <lb ed="#M" n="21"/>invicem, ut in aggregatis evenit, Sive illa habeant inter se ordi<lb ed="#M" break="no" n="22"/>nem ut Exercitus, Sive sine ordine ut acervus Lapidum,
         </p>
-        <p>
+        <p xml:id="tgy5tz-d1e988-d1e272">
           <lb ed="#M" n="23"/>Discrimen inter unum per se et unum per Accidens explicatur
           <pb ed="#M" n="96-r"/>
           <fw type="pageNum" place="top-right">96</fw>
           <lb ed="#M" n="1"/>hoc axiomate: Ens additum ei, quod omnem perfectionem suae essentiae
           <lb ed="#M" n="2"/>debitam actu obtinet, efficit Unum per Accidens.
         </p>
-        <p>
+        <p xml:id="tgy5tz-d1e988-d1e286">
           <lb ed="#M" n="3"/>Quod attinet distinctionem, Illa vario modo definitur, <hi rend="underline">Primo</hi> sic,
           <lb ed="#M" n="4"/>Est remotio seu carentia Identitatis. <hi rend="underline">Secundo</hi> Est indicatio diver<lb ed="#M" break="no" n="5"/>sitatis inter Ens et Ens. <hi rend="underline">Tertio</hi> Est ipsa naturarum inter se
           <lb ed="#M" n="6"/>diversitas. <hi rend="underline">Quarto</hi> est Essentia cuiusque rei explicata per negationem alte<lb ed="#M" break="no" n="7"/>rius Essentiae. <hi rend="underline">Quinto</hi> Est hoc Ens quod non est aliud, Quaecumque harum
           <lb ed="#M" n="8"/>definitionum seligatur, sufficiens utcumque erit. explicatio distinctionis.
         </p>
-        <p>
+        <p xml:id="tgy5tz-d1e988-d1e317">
           <lb ed="#M" n="9"/>Quaedam tamen ex his definitionibus advertendae sunt.
         </p>
-        <p>
+        <p xml:id="tgy5tz-d1e988-d1e322">
           <lb ed="#M" n="10"/><hi rend="underline">Primum</hi> est quod distinctio Sumi possit <unclear reason="difficult" cert="low">dupliciter</unclear> <hi rend="underline">primo</hi> absolute et fundamentaliter
           <lb ed="#M" n="11"/><hi rend="underline">secundo</hi> Respectivè et formaliter, Absolute fundamentaliter sumitur pro ipsa Essentia per nega<lb ed="#M" break="no" n="12"/>tionem alterius Entis explicata, Sive illud existat alterum Ens,
           <lb ed="#M" n="13"/>sive non existat, Respectivè Verò Sumpta dicit <hi rend="underline">duplex</hi> Ens Existens
@@ -155,7 +152,7 @@
           <lb ed="#M" n="18"/>hoc Ens dicitur esse distinctum. Unitas autem huius Entis independens est ab
           <lb ed="#M" n="19"/>omne alio.
         </p>
-        <p>
+        <p xml:id="tgy5tz-d1e988-d1e381">
           <hi rend="underline">Secundum</hi> est absolutè Sumpta distinctio, ut dicit negationem,
           <lb ed="#M" n="20"/>est passio seu proprietas Entis, cum illo convectibilis, Prius nam
           <note type="marginal-note" place="margin-right">
@@ -166,7 +163,7 @@
           <lb ed="#M" n="21"/>intelligibile est Ens secundum se, quam cum negatione alterius Entis,
           <lb ed="#M" n="22"/>Negatio nam supponit Ens tanquam subiectum.
         </p>
-        <p>
+        <p xml:id="tgy5tz-d1e988-d1e405">
           <hi rend="underline">Tertium</hi> est. Quod
           <lb ed="#M" n="23"/>haec distinctio absolutè Sumpta dici etiam possit <seg>accidens<note type="marginal-note" place="margin-right">
             <hi rend="underline">Logicum accidens</hi>
@@ -185,7 +182,7 @@
             <hi rend="underline">Ente. Metaphysicum potest</hi>
           </note></seg>.
         </p>
-        <p>
+        <p xml:id="tgy5tz-d1e988-d1e459">
           Quod Si <hi rend="underline">primo</hi> contra insurgatur. Ex hoc axio<lb ed="#M" break="no" n="10"/>mate: Per quod aliquid constituitur in Suo esse, per id et distinguitur, Sed Ens
           <lb ed="#M" n="11"/>per esse suum constituitur, Ergo et distinguitur. <seg>Ac proinde non accidit Enti distin<lb ed="#M" break="no" n="12"/>gui ab alio<note type="marginal-note" place="margin-left">
             per esse solitarium non
@@ -199,7 +196,7 @@
           <lb ed="#M" n="15"/>accidentaliter, quia Licet Ens non per aliquid a se diversum, Sed per se ipsum distin<lb ed="#M" break="no" n="16"/>guatur necessariò, quia tamen haec negatio alterius Entis est extra primarium
           <lb ed="#M" n="17"/>conceptum definitionis Entis, Idcirco potest dici Ens aliquid distingui acci<lb ed="#M" break="no" n="18"/>dentaliter, non essentialiter.
         </p>
-        <p>
+        <p xml:id="tgy5tz-d1e988-d1e502">
           <lb ed="#M" n="19"/>Quod Si Iterum Insurgatur. Identificatio est Carentia distin<lb ed="#M" break="no" n="20"/>ctionis, Atqui dicitur in praesenti, nullum Ens secundum se esse distinctum ab alio
           <lb ed="#M" n="21"/>Ergo omnes essentiae secundum se sunt identificatae. atqui Illa, quae essentiae compe<lb ed="#M" break="no" n="22"/>tunt secundum se, nusquam possunt deficere, Ergo nunc de facto omnes essentiae
           <lb ed="#M" n="23"/>sunt identificatae, quod est summum Inconveniens. Respondetur per maioris
