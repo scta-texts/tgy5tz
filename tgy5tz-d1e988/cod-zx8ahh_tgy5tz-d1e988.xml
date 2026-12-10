@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Caput 1</title>
+        <author ref="#per-igzigz">Inokentii Gizel</author>
+        <respStmt>
+          <name ref="#MykolaSymchych">Mykola Symchych</name>
+          <resp>Transcription Editor</resp>
+        </respStmt>
+        <respStmt>
+          <name ref="#viktorkotusenko">Viktor Kotusenko</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Caput 1</title>
+          <date when="2026-12-09">December 9, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="M" n="cod-zx8ahh">ms 303-128</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+        <p>Abbreviations are expanded silently.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-09" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text type="diplomatic" xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#M" n="95-r"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="tgy5tz-d1e988">
+        <head xml:id="tgy5tz-d1e988-Hd1e108">Caput 1</head>
+        <head xml:id="tgy5tz-d1e988-Hd1e110" type="question-title">De unitate et distinctione in communi</head>
+        <p xml:id="tgy5tz-d1e988-d1e113">
+          <lb ed="#M" n="2"/>TRACTATVS III
+          <lb ed="#M" n="3"/>De Distinctionibus,
+          <lb ed="#M" n="4"/>CAPVT I.
+          <lb ed="#M" n="5"/>De Vnitate et Distinctione In Communi.
+        </p>
+        <p xml:id="tgy5tz-d1e988-d1e124">
+          <lb ed="#M" n="6"/>Quoniam unitas est fundamentum pluralitatis, et distinctionis, de illa
+          <lb ed="#M" n="7"/>prius agendo <hi rend="underline">Dico</hi> Quod unitas definiri Sic possit:
+          <lb ed="#M" n="8"/>Est essentia positiva Rei explicata per negationem divisionis, Haec ne<lb ed="#M" break="no" n="9"/>gatio divisionis, non est negatio divisionis rei ab alia, Sed rei a se ipsa,
+          <lb ed="#M" n="10"/>unum nam a philosophis definitur: <seg><hi rend="underline">Quod est indivisum in se</hi>
+          <note type="marginal-note" place="margin-right">
+            definitio unius
+          </note>
+          </seg>
+          <hi rend="underline">addunt quidam</hi>
+          <lb ed="#M" n="11"/>Et divisum a quolibet alio. Sed ineptè, nam necesse est, omne Ens
+          <lb ed="#M" n="12"/>actu unum esse, at necesse non est, omne Ens, actu divisum esse ab alio.
+          <lb ed="#M" n="13"/>nam ante mundum conditum Deus erat unus, nec a quopiam erat
+          <lb ed="#M" n="14"/>actu divisus, quia nihil erat praeter Deum, ergo divisum esse ab alio, non per<lb ed="#M" break="no" n="15"/>tinet ad unitatis definitionem, Sed est proprietas, quae posita rerum multi<lb ed="#M" break="no" n="16"/>tudine unitatem sequitur.
+        </p>
+        <p xml:id="tgy5tz-d1e988-d1e165">
+          <lb ed="#M" n="17"/><seg>Unitati opponitur multitudo quatenus multitudo est, non quatenus rationem
+          <lb ed="#M" n="18"/>unius induit aliquo modo.
+          <note type="marginal-note" place="margin-right">
+            Multitudo non potest
+            esse unum discrete
+            <subst><del rend="overwritten">nego</del><add place="superimposed">concedo</add></subst> coniuncte <subst><del rend="overwritten">concedo</del><add place="superimposed">nego</add></subst>
+          </note>
+          </seg>
+          Ad hoc intelligendum <hi rend="underline">Notandum est</hi>
+          <lb ed="#M" n="19"/>Multa bifariam cum uno comparari posse, nempe vel quatenus multa
+          <lb ed="#M" n="20"/>Sunt, hoc est quatenus a se invicem divisa ac distincta sunt, quae
+          <lb ed="#M" n="21"/>multitudinem constituunt: Vel quatenus certum constituunt numerum
+          <pb ed="#M" n="95-v"/>
+          <lb ed="#M" n="1"/>qui unitatis rationem eatenus induit, quatenus in plures eiusmodi
+          <lb ed="#M" n="2"/>numeros dividi non potest, Sic numerus denarius quamvis multitudo quaedam
+          <lb ed="#M" n="3"/>Sit, si singulas unitates spectes, tamen si consideres rationem decadis,
+          <lb ed="#M" n="4"/>unus numerus dici potest, ita nam in se indivisus est, ut dividi nequeat in
+          <lb ed="#M" n="5"/>plures decades, Atque in hoc sensu multitudo non opponitur unitati,
+          <lb ed="#M" n="6"/>Sed modus quidam unitatis est licet imperfectus, Multitudo igitur unitati
+          <lb ed="#M" n="7"/>opponitur, quatenus constat divisione quadam Entium, ac divisione eorum a se
+          <lb ed="#M" n="8"/>invicem.
+        </p>
+        <p xml:id="tgy5tz-d1e988-d1e219">
+          <lb ed="#M" n="9"/>Ex iis, quae una sunt, quaedam dicuntur una per se, quaedam, per Accidens,
+          <lb ed="#M" n="10"/><hi rend="underline">Una per se</hi> dicuntur, quae in sua essentia completa sunt. Completa autem illa
+          <lb ed="#M" n="11"/>dicuntur, quae omnia habere ea censentur, quae intrinsece ad essentiam rei perfec<lb ed="#M" break="no" n="12"/>tè constituendam requiruntur, Et talia <hi rend="underline">primo</hi> sunt vel <hi rend="underline">Simplicia</hi>, ut
+          <lb ed="#M" n="13"/>Deus, Angeli, <hi rend="underline">vel composita</hi>, id est aliqua unione copulata, ut sub<lb ed="#M" break="no" n="14"/>stantiae Corporeae. Unum per Accidens dicitur, Cum ei quod per se unum atque
+          <lb ed="#M" n="15"/>in sua essentia perfectum est, aliud quid adiungitur, <hi rend="underline">Quod fit duobus Modis</hi>
+          <lb ed="#M" n="16"/><hi rend="underline">primo</hi> Cum Accidens adiungitur substantiae, ut fit in iis quae dicuntur concre<lb ed="#M" break="no" n="17"/>ta, Licet nam Accidens substantiae uniatur, ideo tamen non efficit unum per se,
+          <lb ed="#M" n="18"/>Sed per accidens, quia iam invenit essentiam rei perfectam. <hi rend="underline">Secundo</hi> Cum
+          <lb ed="#M" n="19"/>adiunguntur plura eiusdem generis puta vel substantiae cum substantiis,
+          <lb ed="#M" n="20"/>Vel accidentia cum accidentibus, Quae tamen discreta manent ac divisa
+          <lb ed="#M" n="21"/>invicem, ut in aggregatis evenit, Sive illa habeant inter se ordi<lb ed="#M" break="no" n="22"/>nem ut Exercitus, Sive sine ordine ut acervus Lapidum,
+        </p>
+        <p xml:id="tgy5tz-d1e988-d1e272">
+          <lb ed="#M" n="23"/>Discrimen inter unum per se et unum per Accidens explicatur
+          <pb ed="#M" n="96-r"/>
+          <fw type="pageNum" place="top-right">96</fw>
+          <lb ed="#M" n="1"/>hoc axiomate: Ens additum ei, quod omnem perfectionem suae essentiae
+          <lb ed="#M" n="2"/>debitam actu obtinet, efficit Unum per Accidens.
+        </p>
+        <p xml:id="tgy5tz-d1e988-d1e286">
+          <lb ed="#M" n="3"/>Quod attinet distinctionem, Illa vario modo definitur, <hi rend="underline">Primo</hi> sic,
+          <lb ed="#M" n="4"/>Est remotio seu carentia Identitatis. <hi rend="underline">Secundo</hi> Est indicatio diver<lb ed="#M" break="no" n="5"/>sitatis inter Ens et Ens. <hi rend="underline">Tertio</hi> Est ipsa naturarum inter se
+          <lb ed="#M" n="6"/>diversitas. <hi rend="underline">Quarto</hi> est Essentia cuiusque rei explicata per negationem alte<lb ed="#M" break="no" n="7"/>rius Essentiae. <hi rend="underline">Quinto</hi> Est hoc Ens quod non est aliud, Quaecumque harum
+          <lb ed="#M" n="8"/>definitionum seligatur, sufficiens utcumque erit. explicatio distinctionis.
+        </p>
+        <p xml:id="tgy5tz-d1e988-d1e317">
+          <lb ed="#M" n="9"/>Quaedam tamen ex his definitionibus advertendae sunt.
+        </p>
+        <p xml:id="tgy5tz-d1e988-d1e322">
+          <lb ed="#M" n="10"/><hi rend="underline">Primum</hi> est quod distinctio Sumi possit <unclear reason="difficult" cert="low">dupliciter</unclear> <hi rend="underline">primo</hi> absolute et fundamentaliter
+          <lb ed="#M" n="11"/><hi rend="underline">secundo</hi> Respectivè et formaliter, Absolute fundamentaliter sumitur pro ipsa Essentia per nega<lb ed="#M" break="no" n="12"/>tionem alterius Entis explicata, Sive illud existat alterum Ens,
+          <lb ed="#M" n="13"/>sive non existat, Respectivè Verò Sumpta dicit <hi rend="underline">duplex</hi> Ens Existens
+          <lb ed="#M" n="14"/>in quibus, instar Relationis distinctio concipitur. <seg>Hanc Secundam distin<lb ed="#M" break="no" n="15"/>ctionem ab Ente et ab eius <hi rend="underline">Unitate accidentaliter distingui certum</hi>
+          <lb ed="#M" n="16"/>est<note type="marginal-note" place="margin-right">
+            distinctio respectivè
+            sumpta distinguitur <unclear reason="reproduction" cert="high">acci</unclear><hi rend="underline">dentaliter.
+            nota bene</hi>
+          </note><note type="marginal-note" place="margin-right">
+            et curat existentia
+            <hi rend="underline">Entia</hi> absoluta
+            non curat Entia existentia;
+            sed licet sint
+            <hi rend="underline">vel non sint</hi>
+          </note></seg>,
+          quia distinctio ista praeter Unitatem huius Entis, quod dicitur distinctum,
+          <lb ed="#M" n="17"/>connotat tanquam terminum Unitatem alius Entis existentis, a quo
+          <lb ed="#M" n="18"/>hoc Ens dicitur esse distinctum. Unitas autem huius Entis independens est ab
+          <lb ed="#M" n="19"/>omne alio.
+        </p>
+        <p xml:id="tgy5tz-d1e988-d1e381">
+          <hi rend="underline">Secundum</hi> est absolutè Sumpta distinctio, ut dicit negationem,
+          <lb ed="#M" n="20"/>est passio seu proprietas Entis, cum illo convectibilis, Prius nam
+          <note type="marginal-note" place="margin-right">
+            Hoc Ens quod non est aliud
+            quod non est aliud est <unclear reason="leaf-edge" cert="high">hoc</unclear>
+            <hi rend="underline">Ens. <unclear reason="leaf-edge" cert="high">convertitur</unclear></hi>
+          </note>
+          <lb ed="#M" n="21"/>intelligibile est Ens secundum se, quam cum negatione alterius Entis,
+          <lb ed="#M" n="22"/>Negatio nam supponit Ens tanquam subiectum.
+        </p>
+        <p xml:id="tgy5tz-d1e988-d1e405">
+          <hi rend="underline">Tertium</hi> est. Quod
+          <lb ed="#M" n="23"/>haec distinctio absolutè Sumpta dici etiam possit <seg>accidens<note type="marginal-note" place="margin-right">
+            <hi rend="underline">Logicum accidens</hi>
+          </note></seg>,
+          respectu
+          <lb ed="#M" n="24"/>Entis, quatenus accidens accipitur pro eo, quod est extra Essentiam alicuius
+          <pb ed="#M" n="96-v"/>
+          <lb ed="#M" n="1"/>rei. <unclear reason="difficult">Ratio</unclear> est Quia quaelibet Res essentialiter tantum dicit sua <unclear reason="difficult">praedicata</unclear> Intrinse<lb ed="#M" break="no" n="2"/>ca, per quae definitur, Quidquid autem sit extra definitionem, accidit definito,
+          <lb ed="#M" n="3"/>Sic animalitas definitur, cum dicitur esse Vita Sensibilis, Idcirco non est de eius
+          <lb ed="#M" n="4"/>definitione, quidquid sit aliud a terra. Ergo nec distinguitur essentialiter a ter<lb ed="#M" break="no" n="5"/>ra. Consequentia patet, Quia Si haec distinctio pertineret ad animalitatis essentiam
+          <lb ed="#M" n="6"/>non potuisset Sine illa bene concipi, neque quidditativè definiri. Idem fere
+          <lb ed="#M" n="7"/>censendum est et de Identitate, Quae opponitur distinctioni, <seg>quod Accidens
+          <lb ed="#M" n="8"/>sit Enti identificari cum alio, non est nam de definitione animalis, ut sit idem cum rationali<lb ed="#M" break="no" n="9"/>tate<note type="marginal-note" place="margin-left">
+            Accidens Logicum non
+            potest separari ab
+            <hi rend="underline">Ente. Metaphysicum potest</hi>
+          </note></seg>.
+        </p>
+        <p xml:id="tgy5tz-d1e988-d1e459">
+          Quod Si <hi rend="underline">primo</hi> contra insurgatur. Ex hoc axio<lb ed="#M" break="no" n="10"/>mate: Per quod aliquid constituitur in Suo esse, per id et distinguitur, Sed Ens
+          <lb ed="#M" n="11"/>per esse suum constituitur, Ergo et distinguitur. <seg>Ac proinde non accidit Enti distin<lb ed="#M" break="no" n="12"/>gui ab alio<note type="marginal-note" place="margin-left">
+            per esse solitarium non
+            distinguitur nisi cum negatione:
+            Ens quodlibet.
+            <hi rend="underline">ab alio Ente<unclear reason="difficult" cert="medium">.</unclear></hi>
+          </note></seg>.
+          Respondetur concesso argumento per alterius consequentiae distinctionem;
+          <lb ed="#M" n="13"/>non accidit Enti distingui phisicè, <del rend="strikethrough"><unclear reason="difficult">accidentaliter</unclear></del> conceditur non accidit Logicè
+          <lb ed="#M" n="14"/>negatur, Enim sibi <unclear reason="difficult">ipsa</unclear> non opponuntur, distingui per suum Esse et distingui
+          <lb ed="#M" n="15"/>accidentaliter, quia Licet Ens non per aliquid a se diversum, Sed per se ipsum distin<lb ed="#M" break="no" n="16"/>guatur necessariò, quia tamen haec negatio alterius Entis est extra primarium
+          <lb ed="#M" n="17"/>conceptum definitionis Entis, Idcirco potest dici Ens aliquid distingui acci<lb ed="#M" break="no" n="18"/>dentaliter, non essentialiter.
+        </p>
+        <p xml:id="tgy5tz-d1e988-d1e502">
+          <lb ed="#M" n="19"/>Quod Si Iterum Insurgatur. Identificatio est Carentia distin<lb ed="#M" break="no" n="20"/>ctionis, Atqui dicitur in praesenti, nullum Ens secundum se esse distinctum ab alio
+          <lb ed="#M" n="21"/>Ergo omnes essentiae secundum se sunt identificatae. atqui Illa, quae essentiae compe<lb ed="#M" break="no" n="22"/>tunt secundum se, nusquam possunt deficere, Ergo nunc de facto omnes essentiae
+          <lb ed="#M" n="23"/>sunt identificatae, quod est summum Inconveniens. Respondetur per maioris
+          <lb ed="#M" n="24"/>negationem, nam sicut calor non est carentia frigoris, nam alias Angeli
+          <lb ed="#M" n="25"/>essent calidi, cum frigore careant, Sic similiter identificatio
+          <pb ed="#M" n="97-r"/>
+          <fw type="pageNum" place="top-right">97.</fw>
+          <lb ed="#M" n="1"/>non est carentia distinctionis <seg><hi rend="underline">Sed nexus quispiam Realis adaequatè
+          <lb ed="#M" n="2"/>perfectissimè connectens duas formalitates. Seu est Relatio positiva
+          <lb ed="#M" n="3"/>extrema connectens per se et adaequatè</hi><note type="marginal-note" place="margin-right">
+            <hi rend="underline">definitio Identifi<unclear reason="leaf-edge" cert="high">cationis</unclear></hi>
+          </note></seg>.
+          <seg><hi rend="underline">Distinctio est etiam Relatio
+          <lb ed="#M" n="4"/>positiva connectens extrema, non tamen per se adaequatè</hi><note type="marginal-note" place="margin-right">
+            <hi rend="underline">definitio distincti<unclear reason="leaf-edge" cert="high">onis</unclear></hi>
+          </note></seg>.
+          Hinc patet
+          <lb ed="#M" n="5"/>Quod ex natura sua nihil est quod distinguatur ab alio, quodque
+          <lb ed="#M" n="6"/>ex natura sua alteri identificetur, quia omnia secundum se abstrahuntur ab alio,
+          <lb ed="#M" n="7"/>et dicunt solum Sua quidditativa praedicata.
+        </p>
+      </div>
+    </body>
+  </text>
+</TEI>
